@@ -1,0 +1,13 @@
+# Secrets: the API key lives in .env and must never be committed
+.env
+.env.*
+
+# Downloaded by the program on first run (MITRE ATT&CK data, about 55 MB)
+enterprise-attack-*.json
+
+# Python and editor files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
